@@ -37,7 +37,7 @@
 
 В проекте использовалась предобученная модель YOLOv8n, предназначенная для обнаружения объектов на изображениях.
 
-**Источник модели:** [YOLOv8n Fire and Smoke — Hugging Face](https://huggingface.co/rabahdev/fire-smoke-yolov8n).
+**Источник модели:** [YOLOv8n Fire and Smoke - Hugging Face](https://huggingface.co/rabahdev/fire-smoke-yolov8n).
 
 Использованы готовые веса `best.pt`.
 
